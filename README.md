@@ -8,10 +8,10 @@ Meu diferencial é conhecer a operação por dentro e saber transformar essa dor
 
 Ferramentas simples, gratuitas e testáveis para quem atende:
 
-- **[Enxuga PDF](https://github.com/l3runo-prog/enxuga-pdf)** — comprime PDF para caber no limite de 1 MB do sistema, em arquivo único que funciona 100% offline. O documento é processado no próprio aparelho e não é enviado para servidor nenhum, porque documento de cliente não pode deixar rastro online.
-- **[Leitura de Medidor de Ponteiro](https://github.com/l3runo-prog/leitura-medidor-ponteiro)** — ajuda a ler medidor de ponteiros a partir da foto que o cliente manda, em arquivo único gratuito e offline. Foto ruim se resolve pela máscara guiada sobre o relógio, não por chute: sem certeza, o aplicativo mostra inconclusivo em vez de inventar um dígito.
-- **[Simulador de Parcelamento](https://github.com/l3runo-prog/simulador-parcelamento)** — simula condições de parcelamento mudando entrada, parcelas e categoria sem reiniciar o processo, com cenários lado a lado para comparar na frente do cliente. Arquivo único, gratuito e offline.
-- **[Blá Blá Blá Tradutor](https://github.com/l3runo-prog/blabla-tradutor)** — tradutor do atendimento para consumidores estrangeiros: frases prontas da operação que funcionam sem internet, conversa frente a frente com a tela dividida e voz escolhida para ser entendida. Já testado em atendimento real.
+- **[Enxuga PDF](https://github.com/brunochavante/enxuga-pdf)** — comprime PDF para caber no limite de 1 MB do sistema, em arquivo único que funciona 100% offline. O documento é processado no próprio aparelho e não é enviado para servidor nenhum, porque documento de cliente não pode deixar rastro online.
+- **[Leitura de Medidor de Ponteiro](https://github.com/brunochavante/leitura-medidor-ponteiro)** — ajuda a ler medidor de ponteiros a partir da foto que o cliente manda, em arquivo único gratuito e offline. Foto ruim se resolve pela máscara guiada sobre o relógio, não por chute: sem certeza, o aplicativo mostra inconclusivo em vez de inventar um dígito.
+- **[Simulador de Parcelamento](https://github.com/brunochavante/simulador-parcelamento)** — simula condições de parcelamento mudando entrada, parcelas e categoria sem reiniciar o processo, com cenários lado a lado para comparar na frente do cliente. Arquivo único, gratuito e offline.
+- **[Blá Blá Blá Tradutor](https://github.com/brunochavante/blabla-tradutor)** — tradutor do atendimento para consumidores estrangeiros: frases prontas da operação que funcionam sem internet, conversa frente a frente com a tela dividida e voz escolhida para ser entendida. Já testado em atendimento real.
 
 ## Como eu trabalho
 
